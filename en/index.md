@@ -43,7 +43,7 @@ We process health data only with your explicit consent, which you may withdraw a
 ## 4. Recipients
 
 We do not sell your data. To provide the service, data is shared with:
-- **AI provider:** Google (Gemini API, USA). Meal photo/text is sent for analysis. Photos are sent only for analysis and are not stored on our servers. During the app's testing period we use the free service tier, under which Google may use submitted content to improve its products; please avoid personal information (faces, documents, etc.) in photos. This section will be updated when we move to the paid tier.
+- **AI provider:** Google (Gemini API, USA). Meal photo/text is sent for analysis. Photos are sent only for analysis and are not stored on our servers.
 - **RevenueCat:** subscription status management.
 - **Google and Apple:** sign-in and store payments.
 - **Hosting provider:** netcup GmbH, Germany (EU).

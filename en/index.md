@@ -8,7 +8,7 @@ title: Formiva Privacy Policy
 
 > English convenience translation of the Turkish policy; the Turkish text prevails.
 
-Last updated: 12 December 2026 · Version: 1.0
+Last updated: 17 December 2026 · Version: 1.1
 
 ## 1. Data controller
 
@@ -33,7 +33,7 @@ The app uses camera (meal photos), notification and vibration permissions.
 | Purpose | Legal basis (KVKK) |
 |---|---|
 | Account creation, sign-in, providing the service | Performance of a contract (Art. 5/2-c) |
-| Health data for goal calculation, diary, reports and AI analysis | Explicit consent (Art. 6/2) |
+| Health data for goal calculation, diary, reports and AI analysis | Explicit consent (Art. 6/3-a) |
 | Subscription management | Performance of a contract |
 | Security, abuse prevention, quota and cost control | Legitimate interest (Art. 5/2-f) |
 | Legal obligations | Legal obligation (Art. 5/2-ç) |
@@ -49,7 +49,7 @@ We do not sell your data. To provide the service, data is shared with:
 - **Hosting provider:** netcup GmbH, Germany (EU).
 - Competent authorities upon legal request.
 
-**Cross-border transfer:** some providers' servers may be abroad; the app asks for separate explicit consent. Transfers abroad rely on your explicit consent and/or the providers' standard contractual clauses under KVKK Art. 9; you can withdraw consent in the app settings (AI analysis is then unavailable).
+**Cross-border transfer:** your account and diary data is stored on our server in Germany; meal photos and text are sent to Google (USA) for analysis, and subscription status to RevenueCat (USA). The level of protection in these countries may differ from Türkiye. The app asks for your separate explicit consent to this transfer. You can withdraw it by writing to arivosoft.destek@gmail.com or, where the app offers it, in Profile.
 
 ## 5. Retention
 

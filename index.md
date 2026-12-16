@@ -4,9 +4,9 @@ title: Formiva Gizlilik Politikası
 
 # Formiva Gizlilik Politikası
 
-[English](en/) · [Hesap silme](hesap-silme)
+[English](en/) · [Kullanım Koşulları](kosullar) · [Hesap silme](hesap-silme)
 
-Son güncelleme: 12 Aralık 2026 · Sürüm: 1.0
+Son güncelleme: 17 Aralık 2026 · Sürüm: 1.1
 
 ## 1. Veri sorumlusu
 
@@ -32,7 +32,7 @@ Uygulama, işlevi için kamera (yemek fotoğrafı), bildirim ve titreşim izinle
 | Amaç | Hukuki sebep (KVKK) |
 |---|---|
 | Hesap oluşturma, giriş, hizmetin sunulması | Sözleşmenin ifası (m.5/2-c) |
-| Hedef hesaplama, günlük, rapor ve AI analizi için sağlık verisi işleme | Açık rıza (m.6/2) |
+| Hedef hesaplama, günlük, rapor ve AI analizi için sağlık verisi işleme | Açık rıza (m.6/3-a) |
 | Abonelik yönetimi | Sözleşmenin ifası |
 | Güvenlik, kötüye kullanımın önlenmesi, kota ve maliyet kontrolü | Meşru menfaat (m.5/2-f) |
 | Yasal yükümlülükler | Kanuni yükümlülük (m.5/2-ç) |
@@ -48,7 +48,7 @@ Verilerini satmayız. Hizmetin sunulması için aşağıdaki hizmet sağlayıcı
 - **Barındırma sağlayıcısı:** netcup GmbH, Almanya (AB).
 - Yasal talep halinde yetkili makamlar.
 
-**Yurt dışına aktarım:** Bazı sağlayıcıların sunucuları yurt dışında olabilir. Bu aktarım için uygulamada ayrıca açık rıza istenir. Yurt dışına aktarım KVKK m.9 uyarınca açık rızana ve/veya sağlayıcıların standart sözleşme hükümlerine dayanır; rızanı uygulama ayarlarından geri alabilirsin (bu durumda AI analizi kullanılamaz).
+**Yurt dışına aktarım:** Hesap ve günlük verilerin Almanya'daki sunucumuzda saklanır; yemek fotoğrafı ve metni analiz için Google'a (ABD), abonelik durumu RevenueCat'e (ABD) iletilir. Bu ülkelerdeki koruma düzeyi Türkiye'dekinden farklı olabilir. Aktarım için uygulamada ayrıca açık rızan istenir. Rızanı arivosoft.destek@gmail.com adresine yazarak veya uygulamada bu seçenek sunulduğunda Profil'den geri alabilirsin.
 
 ## 5. Saklama süreleri
 

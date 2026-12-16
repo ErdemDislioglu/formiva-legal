@@ -42,7 +42,7 @@ Sağlık verilerini yalnızca açık rızanla işleriz. Rızanı istediğin zama
 ## 4. Verilerin aktarıldığı taraflar
 
 Verilerini satmayız. Hizmetin sunulması için aşağıdaki hizmet sağlayıcılara aktarım olur:
-- **Yapay zeka sağlayıcısı:** Google (Gemini API, ABD). Yemek fotoğrafı/metni analiz için iletilir. Fotoğraf yalnız analiz için iletilir, sunucularımızda saklanmaz.
+- **Yapay zeka sağlayıcısı:** Google (Gemini API, ABD). Yemek fotoğrafı/metni analiz için; öğün önerisi istediğinde kalan kalori ve besin hedeflerin ile alerji ve yemediğin besinler iletilir. Adın ve e-postan iletilmez. Fotoğraf yalnız analiz için iletilir, sunucularımızda saklanmaz.
 - **RevenueCat:** abonelik durumunun yönetimi için.
 - **Google ve Apple:** oturum açma ve uygulama mağazası ödemeleri için.
 - **Barındırma sağlayıcısı:** netcup GmbH, Almanya (AB).

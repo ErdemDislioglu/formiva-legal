@@ -4,7 +4,7 @@ title: Formiva Privacy Policy
 
 # Formiva Privacy Policy
 
-[Türkçe](../) · [Account deletion](account-deletion)
+[Türkçe](../) · [Terms of Use](terms) · [Account deletion](account-deletion)
 
 > English convenience translation of the Turkish policy; the Turkish text prevails.
 
@@ -43,7 +43,7 @@ We process health data only with your explicit consent, which you may withdraw a
 ## 4. Recipients
 
 We do not sell your data. To provide the service, data is shared with:
-- **AI provider:** Google (Gemini API, USA). Meal photo/text is sent for analysis. Photos are sent only for analysis and are not stored on our servers.
+- **AI provider:** Google (Gemini API, USA). Meal photo/text is sent for analysis; when you ask for a meal suggestion, your remaining calorie and nutrient targets and your allergies and excluded foods are sent. Your name and e-mail are not sent. Photos are sent only for analysis and are not stored on our servers.
 - **RevenueCat:** subscription status management.
 - **Google and Apple:** sign-in and store payments.
 - **Hosting provider:** netcup GmbH, Germany (EU).
